@@ -7,4 +7,4 @@ get_data_count(key)
 
 Trong đó:
   + key (varchar): bắt buộc, khóa key của dữ liệu
-Trả về: int
+  + Trả về: int
