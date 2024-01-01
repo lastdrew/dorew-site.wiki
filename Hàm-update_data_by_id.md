@@ -15,4 +15,4 @@ Trong đó:
 {{update_data_by_id(key, 1, {
     'content': 'Chào mừng các bạn đến với DorewSite phiên bản kỷ niệm dành cho Wap4.co! Shoutbox này là một ví dụ để trình bày cách thực thao tác với dữ liệu, và dưới đây là một số câu lệnh cơ bản:'
 })}}
-``
+```
